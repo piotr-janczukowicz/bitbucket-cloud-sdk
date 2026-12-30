@@ -18,7 +18,7 @@
   <url>https://github.com/piotr-janczukowicz/bitbucket-cloud-sdk</url>
 
   <properties>
-    <bitbucket-cloud-rest-client.version>2.0.0-SNAPSHOT</bitbucket-cloud-rest-client.version>
+    <bitbucket-cloud-rest-client.version>2.0.0</bitbucket-cloud-rest-client.version>
     <common-modules.version>13</common-modules.version>
   </properties>
 
